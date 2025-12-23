@@ -51,21 +51,29 @@
 
 // Real World examples of async/await
 
-const API_URL = "https://api.github.com/users/lakshikaTyagi";
+//const API_URL = "https://api.github.com/users/lakshikaTyagi";
+const API_URL = "https://invalidrandomurli";
 
 
 async function realHandlePromise () {
-    const data = await fetch(API_URL);
-    // it returns a response object which is a promise
-    //console.log(data);
+    try{
+        const data = await fetch(API_URL);
+        // it returns a response object which is a promise
+        //console.log(data);
 
-    const jsonValue = await data.json()
-    // we do .json to convert that response body into json
-    console.log(jsonValue);
-
+        const jsonValue = await data.json();
+        // we do .json to convert that response body into json
+        console.log(jsonValue);
+    } catch(err) {
+        console.log(err);
+    }
+    
     //fetch().then(res => res.json()).then(res => console.log(res));
 
     // fetch() => Response.json() => jsonValue/result
 }
 
 realHandlePromise();
+
+// Error Handling
+ 
