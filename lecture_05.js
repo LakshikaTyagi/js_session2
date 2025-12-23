@@ -76,4 +76,8 @@ async function realHandlePromise () {
 realHandlePromise();
 
 // Error Handling
+
+//method 1 :  wrap the code inside try block and then add catch method
+
+// method 2 : realHandlePromise().catch(err => console.log(err));
  
